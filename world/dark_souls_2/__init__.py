@@ -55,6 +55,8 @@ class DS2World(World):
     item_name_groups = group_table
     location_name_groups = location_name_groups
 
+    web = DarkSouls2Web()
+
     def generate_early(self) -> None:
         if self.options.early_blacksmith == "early_global":
             self.multiworld.early_items[self.player]["Lenigrast's Key"] = 1
